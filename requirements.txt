@@ -179,3 +179,8 @@ wheel==0.48.0
 wrapt==2.5.1
 xeus-python==0.19.0
 xeus-python-shell==0.8.1
+ipynb
+pandas
+category-encoders
+matplotlib
+optuna
