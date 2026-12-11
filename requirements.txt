@@ -22,6 +22,14 @@ nvidia-nvtx==13.4.92
 pillow==12.3.0
 setuptools==78.1.0
 sympy==1.14.0
-torch==2.16.0.dev20261017+cu134
-torchvision==0.30.0.dev20261017+cu134
+torch
+torchvision
 typing_extensions==4.16.0
+ipynb
+pandas
+scikit-learn
+imbalanced-learn
+category_encoders
+matplotlib
+torchmetrics
+optuna
